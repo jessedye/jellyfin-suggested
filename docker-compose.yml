@@ -16,5 +16,3 @@ services:
       - MIN_TMDB_RATING=${MIN_TMDB_RATING:-6.0}
       - MIN_TMDB_VOTES=${MIN_TMDB_VOTES:-50}
       - LOG_LEVEL=${LOG_LEVEL:-INFO}
-    # For one-time runs, or use with cron on the host
-    # To run: docker compose run --rm jellyfin-suggested
